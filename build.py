@@ -69,8 +69,10 @@ def build(lang, path):
 
 
 if __name__ == "__main__":
-    if DIST.exists():
-        shutil.rmtree(DIST)
-    shutil.copytree(PUBLIC, DIST)
+    # papkaning o'zini emas, ichini tozalaymiz (lokal server ochiq bo'lsa ham ishlaydi)
+    DIST.mkdir(exist_ok=True)
+    for item in DIST.iterdir():
+        shutil.rmtree(item) if item.is_dir() else item.unlink()
+    shutil.copytree(PUBLIC, DIST, dirs_exist_ok=True)
     for code, p, _ in LANGS:
         build(code, p)
