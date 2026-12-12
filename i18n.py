@@ -124,7 +124,7 @@ T = [
     ("· Ko'ngilga yetadigan lazzat</p>", "· Вкус, который трогает душу</p>", "· Flavour that warms the heart</p>"),
     ("<span>obunachi</span>", "<span>подписчиков</span>", "<span>followers</span>"),
     ("<span>post</span>", "<span>публикаций</span>", "<span>posts</span>"),
-    ("Obuna bo'lish ↗", "Подписаться ↗", "Follow ↗"),
+    ("Obuna bo'lish <svg", "Подписаться <svg", "Follow <svg"),
     ('alt="Katta assorti patnisi"', 'alt="Большое ассорти"', 'alt="Large sharing platter"'),
     ('alt="Qovurma lag\'mon"', 'alt="Жареный лагман"', 'alt="Fried lagman"'),
     ('alt="Tandir somsa tayyorlanmoqda"', 'alt="Готовится тандырная самса"', 'alt="Tandoor somsa being made"'),
